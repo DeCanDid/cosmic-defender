@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Cosmic Defender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="canvas"></canvas>
+
+        <div id="ui">
+            <div class="stat"> ⭐ Score: <span id="score">0</span></div>
+            <div class="stat"> ❤️ Lives: <span id="lives">3</span></div>
+        </div>
+
+        <div id="mobileControls">
+            <div class="control-group">
+                <div class="control-btn" id="leftBtn">◀</div>
+                <div class="control-btn" id="rightBtn">▶</div>
+            </div>
+            <div class="control-group">
+                <div class="control-btn shoot-btn" id="shootBtn">🔥</div>
+            </div>
+        </div>
+
+        <div id="startScreen">
+            <h1>COSMIC DEFENDER</h1>
+            <p class="subtitle">Defend the galaxy from alien invaders!</p>
+            <button class="btn" onclick="startGame()">Start Mission</button>
+            <p class="controls" id="controlsText">Use ← → arrows to move • SPACE to shoot</p>
+        </div>
+
+        <div id="gameOverScreen">
+            <h1>MISSION COMPLETE</h1>
+            <div id="finalScore"></div>
+            <button class="btn" onclick="restartGame()">Play Again</button>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
